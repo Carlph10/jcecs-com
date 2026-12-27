@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteFrame } from "@/components/site-frame";
+import { HeroVideo } from "@/components/hero-video";
 import { PortfolioFilter } from "@/components/portfolio-filter";
 import { InquiryForm } from "@/components/inquiry-form";
 import { heroPhoto, heroPhotoLarge, heroPhotoSmall, LICENSE, media, pageBanners, pageMeta, photoLabel, servicePhotos } from "@/lib/site";
@@ -34,12 +35,13 @@ function Home() {
           decoding="async"
           alt={photoLabel(heroPhoto)}
         />
+        <HeroVideo />
         <div className="stage-copy">
           <p className="eyebrow">Bellevue · Eastside · Snoqualmie Valley</p>
           <h1>Seattle’s premier home builder and remodeler since 1984</h1>
           <p>Custom homes, remodels, and the care that follows.</p>
           <div className="stage-actions">
-            <Link className="btn" to="/jc-gallery">
+            <Link className="btn" to="/jc-gallery" search={{ filter: "all" }}>
               View the work
             </Link>
             <Link className="btn btn-ghost" to="/contact-us">
@@ -158,7 +160,7 @@ function Home() {
         <div className="section-head">
           <p className="eyebrow">Portfolio</p>
           <h2>Selected work</h2>
-          <Link className="text-link" to="/jc-gallery">
+          <Link className="text-link" to="/jc-gallery" search={{ filter: "all" }}>
             All projects
           </Link>
         </div>

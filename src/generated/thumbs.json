@@ -1768,5 +1768,245 @@
       "file": "gallery/before-after/stoecker-kitchen-after.webp",
       "w": 1600
     }
+  ],
+  "gallery/homepage/HomeBuild/white-house-front-elevation-and-drive.webp": [
+    {
+      "file": "gallery/homepage/HomeBuild/white-house-front-elevation-and-drive-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/homepage/HomeBuild/white-house-front-elevation-and-drive.webp",
+      "w": 1280
+    }
+  ],
+  "gallery/homepage/IndoorSpaces/living-room-with-tall-grid-windows.webp": [
+    {
+      "file": "gallery/homepage/IndoorSpaces/living-room-with-tall-grid-windows-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/homepage/IndoorSpaces/living-room-with-tall-grid-windows.webp",
+      "w": 1280
+    }
+  ],
+  "gallery/homepage/IndoorSpaces/living-room-with-loft-and-stair.webp": [
+    {
+      "file": "gallery/homepage/IndoorSpaces/living-room-with-loft-and-stair-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/homepage/IndoorSpaces/living-room-with-loft-and-stair.webp",
+      "w": 1280
+    }
+  ],
+  "gallery/homepage/Kitchens/white-kitchen-island-with-green-stools.webp": [
+    {
+      "file": "gallery/homepage/Kitchens/white-kitchen-island-with-green-stools-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/homepage/Kitchens/white-kitchen-island-with-green-stools.webp",
+      "w": 1280
+    }
+  ],
+  "gallery/homepage/Bathrooms/primary-bath-with-glass-shower.webp": [
+    {
+      "file": "gallery/homepage/Bathrooms/primary-bath-with-glass-shower-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/homepage/Bathrooms/primary-bath-with-glass-shower.webp",
+      "w": 1280
+    }
+  ],
+  "gallery/homepage/HomeBuild/white-house-rear-elevation.webp": [
+    {
+      "file": "gallery/homepage/HomeBuild/white-house-rear-elevation-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/homepage/HomeBuild/white-house-rear-elevation.webp",
+      "w": 1280
+    }
+  ],
+  "gallery/homepage/OutdoorSpaces/rear-patio-with-lounge-chairs.webp": [
+    {
+      "file": "gallery/homepage/OutdoorSpaces/rear-patio-with-lounge-chairs-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/homepage/OutdoorSpaces/rear-patio-with-lounge-chairs.webp",
+      "w": 1280
+    }
+  ],
+  "gallery/homepage/Pools/spa-on-the-back-lawn.webp": [
+    {
+      "file": "gallery/homepage/Pools/spa-on-the-back-lawn-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/homepage/Pools/spa-on-the-back-lawn.webp",
+      "w": 1280
+    }
+  ],
+  "gallery/before-after/kennedy-kitchen-before.webp": [
+    {
+      "file": "gallery/before-after/kennedy-kitchen-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-kitchen-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-kitchen-after.webp": [
+    {
+      "file": "gallery/before-after/kennedy-kitchen-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-kitchen-after.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-kitchen-2-before.webp": [
+    {
+      "file": "gallery/before-after/kennedy-kitchen-2-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-kitchen-2-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-kitchen-2-after.webp": [
+    {
+      "file": "gallery/before-after/kennedy-kitchen-2-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-kitchen-2-after.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-bath-before.webp": [
+    {
+      "file": "gallery/before-after/kennedy-bath-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-bath-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-bath-after.webp": [
+    {
+      "file": "gallery/before-after/kennedy-bath-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-bath-after.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-bath-2-before.webp": [
+    {
+      "file": "gallery/before-after/kennedy-bath-2-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-bath-2-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-bath-2-after.webp": [
+    {
+      "file": "gallery/before-after/kennedy-bath-2-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-bath-2-after.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-sauna-before.webp": [
+    {
+      "file": "gallery/before-after/kennedy-sauna-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-sauna-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-sauna-after.webp": [
+    {
+      "file": "gallery/before-after/kennedy-sauna-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-sauna-after.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-deck-before.webp": [
+    {
+      "file": "gallery/before-after/kennedy-deck-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-deck-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-deck-after.webp": [
+    {
+      "file": "gallery/before-after/kennedy-deck-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-deck-after.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-front-before.webp": [
+    {
+      "file": "gallery/before-after/kennedy-front-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-front-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-front-after.webp": [
+    {
+      "file": "gallery/before-after/kennedy-front-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-front-after.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-great-room-before.webp": [
+    {
+      "file": "gallery/before-after/kennedy-great-room-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-great-room-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/kennedy-great-room-after.webp": [
+    {
+      "file": "gallery/before-after/kennedy-great-room-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/kennedy-great-room-after.webp",
+      "w": 1024
+    }
   ]
 }

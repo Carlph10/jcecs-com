@@ -32,7 +32,6 @@ const groups = [
   { id: "commercial", label: "Commercial", files: commercialPhotos },
 ] as const;
 
-const remodelFilters = new Set(["kitchens", "bathrooms", "indoor", "outdoor-kitchens"]);
 const thumbSizes = "(max-width: 600px) 100vw, (max-width: 900px) 50vw, (max-width: 1100px) 33vw, 25vw";
 
 function thumbSrcSet(file: string) {
@@ -52,9 +51,7 @@ export function PortfolioFilter({ initial = "all", limit }: { initial?: string; 
     const unique = [...new Set(match ? match.files : [])];
     return typeof limit === "number" ? unique.slice(0, limit) : unique;
   }, [filter, limit]);
-  const pairs = remodelFilters.has(filter)
-    ? beforeAfterPairs.filter((pair) => pair.category === filter)
-    : [];
+  const pairs = beforeAfterPairs.filter((pair) => pair.category === filter);
 
   const step = (dir: 1 | -1) => {
     setOpen((index) => (index === null ? 0 : (index + dir + files.length) % files.length));

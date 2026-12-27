@@ -1,6 +1,6 @@
 export type BeforeAfterPair = {
   id: string;
-  category: "kitchens" | "bathrooms" | "indoor" | "outdoor-kitchens";
+  category: "kitchens" | "bathrooms" | "indoor" | "outdoor-kitchens" | "decks" | "home";
   title?: string;
   before: { src: string; alt: string; width: number; height: number };
   after: { src: string; alt: string; width: number; height: number };
@@ -94,5 +94,79 @@ export const beforeAfterPairs: BeforeAfterPair[] = [
     394,
     "Open room with a tile floor, round columns and a curved ceiling soffit, during the remodel",
     "Remodeled open room with hardwood floors, a curved ceiling soffit with cove lighting and a dining table",
+  ),
+  // Kennedy residence. 2018 listing photos are the before side, 2021 the after.
+  // Angles are not always the same. The small NWMLS mark stays in the corner.
+  pair(
+    "kennedy-kitchen",
+    "kitchens",
+    "Kitchen remodel",
+    1024,
+    683,
+    "Kitchen with white cabinets, a granite island, a floral wallpaper border and a stainless double oven, before the remodel",
+    "Remodeled kitchen with a stone island, glass-front cabinets, a white hood and dark wood floors",
+  ),
+  pair(
+    "kennedy-kitchen-2",
+    "kitchens",
+    "Kitchen remodel, second angle",
+    1024,
+    683,
+    "Second view of the kitchen with a stainless range, double wall ovens and a granite island, before the remodel",
+    "Second view of the remodeled kitchen with a red range, stone counters and glass-front cabinets",
+  ),
+  pair(
+    "kennedy-bath",
+    "bathrooms",
+    "Bathroom remodel",
+    1024,
+    683,
+    "Bathroom with a marble soaking tub, a white vanity and a window over the tub, before the remodel",
+    "Remodeled bathroom with a freestanding tub, blue-green cabinets and a black and white floor",
+  ),
+  pair(
+    "kennedy-bath-2",
+    "bathrooms",
+    "Bathroom remodel, second angle",
+    1024,
+    683,
+    "Bathroom vanity with marble counters, a long mirror and a window, before the remodel",
+    "Second view of the remodeled bathroom with a freestanding tub, blue-green cabinets and open shutters",
+  ),
+  pair(
+    "kennedy-sauna",
+    "indoor",
+    "Sauna refinish",
+    1024,
+    683,
+    "Sauna with light wood benches, a heater and pale floor tile, before the refinish",
+    "Sauna with the same benches and heater, refinished wood and a dark tile floor",
+  ),
+  pair(
+    "kennedy-deck",
+    "decks",
+    "Deck",
+    1024,
+    683,
+    "Deck with a brick pier, a scrollwork metal rail and a view toward the trees, before the remodel",
+    "Same deck and scrollwork rail after the remodel, with the brick paver floor in the foreground",
+  ),
+  pair(
+    "kennedy-front",
+    "home",
+    "Front of the house",
+    1024,
+    683,
+    "Brick house with a pointed entry, a round turret and a three-car garage, before the remodel",
+    "Same brick front after the remodel, with trimmed hedges and a clearer view of the entry and garage",
+  ),
+  pair(
+    "kennedy-great-room",
+    "indoor",
+    "Great room with arched windows",
+    1024,
+    683,
+    "Great room with tall arched windows, a wood mantel and a dining arch, before the remodel",
+    "Same great room after the remodel, with dark window trim, a new mantel and a ring chandelier",
   ),
 ];

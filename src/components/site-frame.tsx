@@ -198,7 +198,7 @@ export function SiteFrame({ children, home }: { children: ReactNode; home?: bool
               <Link to="/">Home</Link>
             </p>
             <p>
-              <Link to="/jc-gallery">Work</Link>
+              <Link to="/jc-gallery" search={{ filter: "all" }}>Work</Link>
             </p>
             <p>
               <Link to="/what-we-do">Services</Link>

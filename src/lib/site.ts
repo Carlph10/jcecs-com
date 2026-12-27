@@ -88,6 +88,7 @@ export const bathroomPhotos = [
   "gallery/homepage/Bathrooms/31-Bathrooms.jpg",
   "gallery/homepage/Bathrooms/33-Bathrooms.jpg",
   "gallery/homepage/Bathrooms/34-Bathrooms.jpg",
+  `${baths}/primary-bath-with-glass-shower.webp`,
 ];
 
 export const kitchenPhotos = [
@@ -118,6 +119,7 @@ export const kitchenPhotos = [
   `${kitchens}/traditional-kitchen-six.webp`,
   `${kitchens}/traditional-kitchen-seven.webp`,
   `${kitchens}/traditional-kitchen-eight.webp`,
+  `${kitchens}/white-kitchen-island-with-green-stools.webp`,
 ];
 
 export const indoorPhotos = [
@@ -166,6 +168,8 @@ export const indoorPhotos = [
   `${indoor}/meckley-canopy-bedroom.webp`,
   `${indoor}/meckley-bedroom-sitting.webp`,
   `${indoor}/meckley-billiards-room.webp`,
+  `${indoor}/living-room-with-tall-grid-windows.webp`,
+  `${indoor}/living-room-with-loft-and-stair.webp`,
 ];
 
 export const outdoorPhotos = [
@@ -183,6 +187,7 @@ export const outdoorPhotos = [
   `${outdoor}/patio-and-landscaping.webp`,
   `${outdoor}/outdoor-room-detail.webp`,
   `${outdoor}/meckley-backyard-lawn-and-trees.webp`,
+  `${outdoor}/rear-patio-with-lounge-chairs.webp`,
 ];
 
 export const storagePhotos = [
@@ -204,6 +209,8 @@ export const homePhotos = [
   `${homes}/finished-house-front-elevation.webp`,
   `${homes}/finished-house-driveway-elevation.webp`,
   `${homes}/alton-finished-homes-panorama.webp`,
+  `${homes}/white-house-front-elevation-and-drive.webp`,
+  `${homes}/white-house-rear-elevation.webp`,
 ];
 
 export const poolPhotos = [
@@ -212,6 +219,7 @@ export const poolPhotos = [
   `${pools}/pool-and-fire-feature-evening.webp`,
   `${pools}/pool-and-fire-pit-wide.webp`,
   `${pools}/pool-and-fire-pit-angle.webp`,
+  `${pools}/spa-on-the-back-lawn.webp`,
 ];
 
 export const deckPhotos = [
