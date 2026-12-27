@@ -1,9 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteFrame } from "@/components/site-frame";
-import { HeroVideo } from "@/components/hero-video";
+import { HeroStills } from "@/components/hero-stills";
 import { PortfolioFilter } from "@/components/portfolio-filter";
 import { InquiryForm } from "@/components/inquiry-form";
-import { heroPhoto, heroPhotoLarge, heroPhotoSmall, LICENSE, media, pageBanners, pageMeta, photoLabel, servicePhotos } from "@/lib/site";
+import { heroStills, LICENSE, media, pageBanners, pageMeta, photoLabel, servicePhotos } from "@/lib/site";
+
+const heroLead = heroStills[0];
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -12,8 +14,8 @@ export const Route = createFileRoute("/")({
       {
         rel: "preload",
         as: "image",
-        href: media(heroPhoto),
-        imageSrcSet: `${media(heroPhotoSmall)} 1280w, ${media(heroPhoto)} 2560w, ${media(heroPhotoLarge)} 3200w`,
+        href: media(heroLead.src),
+        imageSrcSet: `${media(heroLead.small)} 1280w, ${media(heroLead.src)} 3200w`,
         imageSizes: "100vw",
       },
     ],
@@ -25,17 +27,7 @@ function Home() {
   return (
     <SiteFrame home>
       <section className="stage">
-        <img
-          src={media(heroPhoto)}
-          srcSet={`${media(heroPhotoSmall)} 1280w, ${media(heroPhoto)} 2560w, ${media(heroPhotoLarge)} 3200w`}
-          sizes="100vw"
-          width={2560}
-          height={1707}
-          fetchPriority="high"
-          decoding="async"
-          alt={photoLabel(heroPhoto)}
-        />
-        <HeroVideo />
+        <HeroStills />
         <div className="stage-copy">
           <p className="eyebrow">Bellevue · Eastside · Snoqualmie Valley</p>
           <h1>Seattle’s premier home builder and remodeler since 1984</h1>

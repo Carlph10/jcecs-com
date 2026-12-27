@@ -49,6 +49,45 @@ export const heroPhotoSmall = "gallery/homepage/hero-estate-front-1280.webp";
 /** Same frame at 3200×2133, for large screens. */
 export const heroPhotoLarge = "gallery/homepage/hero-estate-front-3200.webp";
 
+/** Homepage hero, in order. About 6 seconds each. Not added to the gallery. */
+export const heroStills = [
+  {
+    src: "gallery/homepage/hero/estate-front-3200.webp",
+    small: "gallery/homepage/hero/estate-front-1280.webp",
+    width: 3200,
+    height: 2133,
+    alt: "Street view of a finished brick-and-siding custom home with a stone walk, lamp posts and a curved stair, built by JC Enterprises",
+  },
+  {
+    src: "gallery/homepage/hero/estate-stairs-3200.webp",
+    small: "gallery/homepage/hero/estate-stairs-1280.webp",
+    width: 3200,
+    height: 2133,
+    alt: "Curved stone stair and formal entry of a finished brick-and-siding custom home, built by JC Enterprises",
+  },
+  {
+    src: "gallery/homepage/hero/estate-courtyard-3200.webp",
+    small: "gallery/homepage/hero/estate-courtyard-1280.webp",
+    width: 3200,
+    height: 2133,
+    alt: "Fountain courtyard and arched entry of a finished brick-and-siding custom home, built by JC Enterprises",
+  },
+  {
+    src: "gallery/homepage/hero/fanning-kitchen-3200.webp",
+    small: "gallery/homepage/hero/fanning-kitchen-1280.webp",
+    width: 3200,
+    height: 2106,
+    alt: "White kitchen with a granite island, stainless double ovens, and a dining room beyond, built by JC Enterprises",
+  },
+  {
+    src: "gallery/homepage/hero/timber-pergola-3200.webp",
+    small: "gallery/homepage/hero/timber-pergola-1280.webp",
+    width: 3200,
+    height: 2400,
+    alt: "Timber pergola over a deck with a stone fireplace and an outdoor kitchen, built by JC Enterprises",
+  },
+] as const;
+
 /** Distinct banners so pages do not repeat the same thin set. */
 export const pageBanners = {
   hero: heroPhoto,

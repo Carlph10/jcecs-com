@@ -259,18 +259,33 @@ p { margin: 0 0 14px; }
   display: block;
 }
 
-.stage-video {
+.stage-stills {
   position: absolute;
   inset: 0;
   z-index: 0;
+}
+
+.stage-still {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center 42%;
   opacity: 0;
+  transition: opacity 1.5s ease;
 }
 
-.stage-video.is-playing { opacity: 1; }
+.stage-still.is-under {
+  opacity: 1;
+  z-index: 0;
+  transition: none;
+}
+
+.stage-still.is-on {
+  opacity: 1;
+  z-index: 1;
+}
 
 .stage-copy {
   position: absolute;
@@ -617,7 +632,9 @@ p { margin: 0 0 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .stage-video { display: none; }
+  .stage-still { transition: none; }
+  .stage-still:not(:first-child) { display: none; }
+  .stage-still:first-child { display: block; opacity: 1; }
   .before-after-after,
   .before-after-handle,
   .before-after-label {
