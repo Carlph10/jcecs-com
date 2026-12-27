@@ -24,7 +24,7 @@ export function HeroStills() {
       {heroStills.map((still, i) => {
         const on = i === index;
         const under = moving && i === previous;
-        const srcSet = `${media(still.small)} 1280w, ${media(still.src)} 3200w`;
+        const srcSet = "small" in still ? `${media(still.small)} 1280w, ${media(still.src)} ${still.width}w` : undefined;
         return (
           <img
             key={still.src}
