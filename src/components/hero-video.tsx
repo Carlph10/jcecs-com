@@ -15,11 +15,38 @@ export function HeroVideo() {
     const video = ref.current;
     if (!video) return;
     video.muted = true;
-    const stop = () => setHidden(true);
+    let cancelled = false;
+    const stop = () => {
+      if (!cancelled) setHidden(true);
+    };
+    const show = () => {
+      if (!cancelled) setPlaying(true);
+    };
+    if (video.error) {
+      stop();
+      return;
+    }
+    // Autoplay can fire `playing` before hydration attaches onPlaying.
+    // Reveal here if a frame is already moving, and catch the event after.
+    if (!video.paused || (video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && video.currentTime > 0)) {
+      show();
+    }
+    video.addEventListener("playing", show);
     video.addEventListener("error", stop);
     const started = video.play();
-    if (started) started.catch(stop);
-    return () => video.removeEventListener("error", stop);
+    if (started) {
+      started.then(show).catch((err: unknown) => {
+        if (cancelled) return;
+        const name = err instanceof DOMException ? err.name : "";
+        if (name === "AbortError") return;
+        setHidden(true);
+      });
+    }
+    return () => {
+      cancelled = true;
+      video.removeEventListener("playing", show);
+      video.removeEventListener("error", stop);
+    };
   }, []);
 
   if (hidden) return null;
