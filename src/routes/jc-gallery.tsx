@@ -38,11 +38,6 @@ function Gallery() {
     <SiteFrame>
       <PageBanner image={media(pageBanners.gallery)} kicker="Portfolio" title="Selected work" />
       <div id="container">
-        <p className="lede">
-          Finished rooms and houses from the JC Enterprises archive.
-          <br />
-          Filter by the room, or look through the whole set.
-        </p>
         <PortfolioFilter key={filter} initial={filter} />
       </div>
     </SiteFrame>

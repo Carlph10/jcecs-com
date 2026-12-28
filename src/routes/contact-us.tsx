@@ -13,7 +13,7 @@ function Contact() {
   return (
     <SiteFrame>
       <PageBanner image={media(pageBanners.contact)} kicker="Bellevue" title="Contact Us" />
-      <div id="container">
+      <div id="container" className="contact-page">
         <p>Discover why JC Enterprises is the essence of what a luxury homebuilder should be.</p>
         <p>
           Bellevue, Washington
