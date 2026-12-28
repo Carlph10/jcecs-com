@@ -10,7 +10,7 @@ import { beforeAfterPairs } from "@/data/before-after";
 import { heroStills, LICENSE, media, pageBanners, pageMeta, photoLabel, servicePhotos } from "@/lib/site";
 
 const heroLead = heroStills[0];
-const builderPair = beforeAfterPairs.find((pair) => pair.id === "stoecker-kitchen")!;
+const builderPair = beforeAfterPairs.find((pair) => pair.id === "seattle-kitchen-l-shape")!;
 const processPhoto = media("gallery/homepage/IndoorSpaces/wolff-great-room-toward-windows.webp");
 
 export const Route = createFileRoute("/")({

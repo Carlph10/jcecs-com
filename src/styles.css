@@ -5,6 +5,7 @@
   --color-brass: #a6844a;
   --color-brass-deep: #8c6d38;
   --color-line: #e4ddd2;
+  --btn-radius: 5px;
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: Outfit, "Avenir Next", sans-serif;
 }
@@ -94,6 +95,7 @@ p { margin: 0 0 14px; }
 }
 
 .nav-toggle {
+  border-radius: var(--btn-radius);
   display: none;
   align-items: center;
   justify-content: center;
@@ -198,35 +200,49 @@ p { margin: 0 0 14px; }
   justify-content: center;
   min-height: 44px;
   padding: 0 18px;
-  background: var(--color-brass);
+  background: transparent;
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: 14px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  border: 1px solid var(--color-brass);
+  border: 1px solid var(--color-ink);
+  border-radius: var(--btn-radius);
   cursor: pointer;
   transition: background-color 450ms ease, color 450ms ease, border-color 450ms ease;
 }
 
+/* Default .btn sits on a light background: dark outline and dark text. */
 .btn:hover {
-  background: var(--color-brass-deep);
-  border-color: var(--color-brass-deep);
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+/* Buttons on dark backgrounds or photos: white outline and white text. */
+.header-cta,
+.stage .btn {
+  background: transparent;
   color: var(--color-cream);
+  border-color: color-mix(in srgb, var(--color-cream) 70%, transparent);
+}
+
+.header-cta:hover,
+.stage .btn:hover {
+  background: color-mix(in srgb, var(--color-cream) 16%, transparent);
+  color: var(--color-cream);
+  border-color: var(--color-cream);
 }
 
 .btn-ghost {
   background: transparent;
   color: var(--color-cream);
   border-color: color-mix(in srgb, var(--color-cream) 55%, transparent);
+  border-radius: var(--btn-radius);
 }
 
-.btn-ghost:hover {
-  background: var(--color-cream);
-  color: var(--color-ink);
-  border-color: var(--color-cream);
-}
+
 
 .text-link {
   display: inline-flex;
@@ -335,18 +351,14 @@ p { margin: 0 0 14px; }
 }
 
 .stage .btn {
-  border-radius: 999px;
+  border-radius: var(--btn-radius);
   background: transparent;
   color: var(--color-cream);
   border-color: color-mix(in srgb, var(--color-cream) 70%, transparent);
   min-width: 190px;
 }
 
-.stage .btn:hover {
-  background: var(--color-cream);
-  color: var(--color-ink);
-  border-color: var(--color-cream);
-}
+ 
 
 .page-banner {
   position: relative;
@@ -823,14 +835,20 @@ blockquote footer {
   justify-self: start;
   min-height: 44px;
   padding: 0 22px;
-  background: var(--color-ink);
-  color: var(--color-cream);
-  border: 0;
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-ink);
+  border-radius: var(--btn-radius);
   font-family: var(--font-sans);
   font-size: 16px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   cursor: pointer;
+  transition: background-color 450ms ease, color 450ms ease, border-color 450ms ease;
+}
+
+.send:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
 }
 
 .send:disabled { opacity: 0.6; cursor: wait; }
@@ -968,6 +986,7 @@ blockquote footer {
     min-height: 44px;
     padding: 0 12px;
     border: 1px solid color-mix(in srgb, var(--color-cream) 45%, transparent);
+    border-radius: var(--btn-radius);
     letter-spacing: 0.08em;
     text-transform: uppercase;
     font-size: 16px;
@@ -1295,7 +1314,7 @@ blockquote footer {
   .contact-options { grid-template-columns: 1fr; }
 }
 
-/* Homepage process band: photo under a dark overlay, drifting on scroll */
+/* Homepage process band: photo under a dark overlay, locked to the viewport while the section scrolls */
 .band-photo {
   position: relative;
   isolation: isolate;
@@ -1307,15 +1326,19 @@ blockquote footer {
 
 .band-parallax {
   position: absolute;
-  left: 0;
-  right: 0;
-  top: -22%;
-  height: 144%;
+  inset: 0;
   z-index: -2;
+  clip-path: inset(0);
+}
+
+.band-parallax-image {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   background-size: cover;
   background-position: center 45%;
   background-repeat: no-repeat;
-  will-change: transform;
 }
 
 .band-photo::after {
@@ -1342,7 +1365,9 @@ blockquote footer {
 .band-photo .process span { color: #e4c98a; }
 
 @media (prefers-reduced-motion: reduce) {
-  .band-parallax { transform: none !important; }
+  .band-parallax-image {
+    position: absolute;
+  }
 }
 
 /* Homepage builder section: before and after slider */
@@ -1357,4 +1382,11 @@ blockquote footer {
   font-size: 14px;
   letter-spacing: 0.04em;
   color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}
+
+.contact .label-text { display: inline; }
+.contact .required-mark {
+  margin-left: 3px;
+  color: #c62828;
+  font-weight: 600;
 }

@@ -1,14 +1,21 @@
 import { useState } from "react";
 import { sendInquiry } from "@/lib/inquiry";
 
-/** Services named on the JC Enterprises site, plus an "Anything else" choice. */
+/** Services named on the JC Enterprises site. Choosing one is optional. */
 const inquiryServices = [
   "Luxury custom builds",
   "Remodeling and renovations",
   "Maintenance",
   "Dream bathroom",
-  "Anything else",
 ] as const;
+
+function RequiredMark() {
+  return (
+    <span className="required-mark" aria-hidden="true">
+      *
+    </span>
+  );
+}
 
 export function InquiryForm({
   source,
@@ -25,7 +32,6 @@ export function InquiryForm({
   detailed?: boolean;
 }) {
   const [state, setState] = useState<"idle" | "sending" | "sent" | "unconfigured" | "failed">("idle");
-  const [serviceError, setServiceError] = useState(false);
 
   if (state === "sent") {
     return <p className="thanks">Thank you. Carl and Cindy have your note and will be in touch.</p>;
@@ -54,14 +60,9 @@ export function InquiryForm({
           const last = String(form.get("last-name") ?? "").trim();
           name = [first, last].filter(Boolean).join(" ");
           const services = form.getAll("services").map((value) => String(value));
-          if (services.length === 0) {
-            setServiceError(true);
-            return;
-          }
-          setServiceError(false);
-          subject = `Considering: ${services.join(", ")}`;
+          subject = services.length ? `Considering: ${services.join(", ")}` : "";
           const note = String(form.get("your-note") ?? "").trim();
-          message = [`Services: ${services.join(", ")}`, note ? `Anything else we should know: ${note}` : null]
+          message = [services.length ? `Services: ${services.join(", ")}` : null, note ? `Anything else we should know: ${note}` : null]
             .filter((line) => line !== null)
             .join("\n\n");
         }
@@ -86,11 +87,11 @@ export function InquiryForm({
       {detailed ? (
         <div className="contact-names">
           <label>
-            First name
+            <span className="label-text">First name<RequiredMark /></span>
             <input name="first-name" required autoComplete="given-name" />
           </label>
           <label>
-            Last name
+            <span className="label-text">Last name<RequiredMark /></span>
             <input name="last-name" required autoComplete="family-name" />
           </label>
         </div>
@@ -101,11 +102,11 @@ export function InquiryForm({
         </label>
       )}
       <label>
-        Your email
+        {detailed ? <span className="label-text">Your email<RequiredMark /></span> : "Your email"}
         <input name="your-email" type="email" required autoComplete="email" />
       </label>
       <label>
-        {detailed ? "Phone" : "Phone (optional)"}
+        {detailed ? <span className="label-text">Phone<RequiredMark /></span> : "Phone (optional)"}
         <input name="your-phone" type="tel" required={detailed} autoComplete="tel" />
       </label>
       {showSubject && !detailed ? (
@@ -116,7 +117,7 @@ export function InquiryForm({
       ) : null}
       {detailed ? (
         <>
-          <fieldset className="contact-services" aria-describedby={serviceError ? "services-error" : undefined}>
+          <fieldset className="contact-services">
             <legend>What are you considering? (select all that apply)</legend>
             <div className="contact-options">
               {inquiryServices.map((service) => (
@@ -125,17 +126,11 @@ export function InquiryForm({
                     type="checkbox"
                     name="services"
                     value={service}
-                    onChange={() => setServiceError(false)}
                   />
                   <span>{service}</span>
                 </label>
               ))}
             </div>
-            {serviceError ? (
-              <p className="form-note" id="services-error" role="alert">
-                Please choose at least one.
-              </p>
-            ) : null}
           </fieldset>
           <label>
             Anything else we should know (optional)
