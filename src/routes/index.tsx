@@ -15,8 +15,6 @@ export const Route = createFileRoute("/")({
         rel: "preload",
         as: "image",
         href: media(heroLead.src),
-        imageSrcSet: `${media(heroLead.small)} 1280w, ${media(heroLead.src)} ${heroLead.width}w`,
-        imageSizes: "100vw",
       },
     ],
   }),

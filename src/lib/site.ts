@@ -52,25 +52,10 @@ export const heroPhotoLarge = "gallery/homepage/hero-estate-front-3200.webp";
 /** Homepage hero, in order. About 6 seconds each. Not added to the gallery. */
 export const heroStills = [
   {
-    src: "gallery/homepage/hero/estate-stairs-3840.webp",
-    small: "gallery/homepage/hero/estate-stairs-1280.webp",
-    width: 3840,
-    height: 2560,
-    alt: "Curved stone stair and formal entry of a finished brick-and-siding custom home, built by JC Enterprises",
-  },
-  {
-    src: "gallery/homepage/hero/estate-courtyard-3840.webp",
-    small: "gallery/homepage/hero/estate-courtyard-1280.webp",
-    width: 3840,
-    height: 2560,
-    alt: "Fountain courtyard and arched entry of a finished brick-and-siding custom home, built by JC Enterprises",
-  },
-  {
-    src: "gallery/homepage/hero/fanning-kitchen-3840.webp",
-    small: "gallery/homepage/hero/fanning-kitchen-1280.webp",
-    width: 3840,
-    height: 2528,
-    alt: "White kitchen with a granite island, stainless double ovens, and a dining room beyond, built by JC Enterprises",
+    src: "gallery/homepage/hero/wolff-twilight-front.webp",
+    width: 1154,
+    height: 641,
+    alt: "Twilight front elevation of a modern custom home among evergreens, with warm interior lighting, stone and wood cladding, and a paved motor court, built by JC Enterprises",
   },
   {
     src: "gallery/homepage/hero/estate-front-3840.webp",
@@ -80,10 +65,11 @@ export const heroStills = [
     alt: "Street view of a finished brick-and-siding custom home with a stone walk, lamp posts and a curved stair, built by JC Enterprises",
   },
   {
-    src: "gallery/homepage/hero/wolff-twilight-front.webp",
-    width: 1154,
-    height: 641,
-    alt: "Twilight front elevation of a modern custom home among evergreens, with warm interior lighting, stone and wood cladding, and a paved motor court, built by JC Enterprises",
+    src: "gallery/homepage/hero/fanning-kitchen-3840.webp",
+    small: "gallery/homepage/hero/fanning-kitchen-1280.webp",
+    width: 3840,
+    height: 2528,
+    alt: "White kitchen with a granite island, stainless double ovens, and a dining room beyond, built by JC Enterprises",
   },
 ] as const;
 
