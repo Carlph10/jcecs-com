@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { LICENSE } from "@/lib/site";
 
-const WORDMARK = "/images/wix/05a926_ebb111416e6841a5bf276ffa9a1b322c.png";
+const WORDMARK = "/images/jc-enterprises-logo.png";
 
 function current(path: string, href: string) {
   if (href === "/") return path === "/";
@@ -106,7 +106,7 @@ export function SiteFrame({ children, home }: { children: ReactNode; home?: bool
       <header id="header" className={solid || open ? "is-solid" : ""}>
         <div className="header-inner">
           <Link to="/" className="brand" onClick={() => setOpen(false)}>
-            <img src={WORDMARK} alt="JC Enterprises" width={600} height={50} />
+            <img src={WORDMARK} alt="JC Enterprises" width={1800} height={172} />
           </Link>
           <nav id="top-menu" ref={menuRef} className={open ? "open" : ""}>
             <ul>
@@ -173,7 +173,7 @@ export function SiteFrame({ children, home }: { children: ReactNode; home?: bool
       <footer id="footer-row">
         <div id="footer">
           <div>
-            <img src={WORDMARK} alt="" width={600} height={50} />
+            <img src={WORDMARK} alt="" width={1800} height={172} />
             <p className="motto">Seattle’s premier home builder and remodeler since 1984</p>
           </div>
           <div>

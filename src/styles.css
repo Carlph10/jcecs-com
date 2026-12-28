@@ -880,7 +880,7 @@ blockquote footer {
   gap: 32px;
 }
 
-#footer img { width: 180px; }
+#footer img { width: 180px; height: auto; }
 #footer h2 {
   margin: 0 0 12px;
   font-family: var(--font-sans);
