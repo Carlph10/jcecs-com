@@ -887,8 +887,28 @@ blockquote footer {
 
 #footer-row {
   margin-top: auto;
-  background: var(--color-ink);
+  position: relative;
+  isolation: isolate;
+  background-color: var(--color-ink);
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(20, 19, 17, 0.78) 0%,
+      rgba(20, 19, 17, 0.7) 45%,
+      rgba(20, 19, 17, 0.86) 100%
+    ),
+    url("/images/images/gallery/homepage/hero/wolff-twilight-front.webp");
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
   color: var(--color-cream);
+}
+
+#footer-row .motto,
+#footer-row p,
+#footer-row h2,
+#footer-row a {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
 }
 
 #footer {
@@ -1057,4 +1077,119 @@ blockquote footer {
 
 @media (min-width: 1100px) {
   .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* Why Us: single combined intro and one large rotating quote */
+.why-intro {
+  max-width: 46em;
+  margin: 0 auto 40px;
+  text-align: center;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.why-quotes {
+  max-width: 900px;
+  margin: 24px auto 0;
+  padding: 48px 40px 28px;
+  text-align: center;
+}
+
+.why-quotes-stage {
+  display: grid;
+  align-items: center;
+}
+
+.why-quote {
+  grid-area: 1 / 1;
+  padding: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 900ms ease, transform 900ms ease, visibility 0s linear 900ms;
+}
+
+.why-quote.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 900ms ease, transform 900ms ease, visibility 0s;
+}
+
+.why-quote p {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.6vw, 34px);
+  line-height: 1.4;
+}
+
+.why-quote footer {
+  margin-top: 26px;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-brass-deep);
+}
+
+.why-quotes-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.why-quotes-arrow {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-ink);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 450ms ease, border-color 450ms ease;
+}
+
+.why-quotes-arrow:hover { border-color: var(--color-brass); background: var(--color-paper); }
+
+.why-quotes-dots { display: flex; gap: 4px; }
+
+.why-quotes-dot {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.why-quotes-dot::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  border: 1px solid var(--color-brass);
+  background: transparent;
+  transition: background-color 450ms ease;
+}
+
+.why-quotes-dot.is-active::after { background: var(--color-brass); }
+
+.why-quotes-arrow:focus-visible,
+.why-quotes-dot:focus-visible { outline: 3px solid var(--color-brass); outline-offset: 2px; }
+
+@media (max-width: 900px) {
+  .why-quotes { padding: 28px 4px 16px; }
+  .why-intro { font-size: 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .why-quote,
+  .why-quote.is-active { transition: none; transform: none; }
 }
