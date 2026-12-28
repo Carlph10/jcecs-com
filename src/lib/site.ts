@@ -16,20 +16,34 @@ export const LICENSE = "JCENTEC875JQ";
 export const siteUrl = "https://jcecs-com.vercel.app";
 export const siteDescription =
   "Seattle's premier home builder and remodeler since 1984. Luxury custom builds, remodeling and renovations, maintenance, and creation of your dream bathroom.";
-export const ogImage = `${siteUrl}/og/jcecs-og-1200x630.jpg`;
+export const shareUrl = "https://www.jcecs.com";
+export const shareTitle = "Seattle's premier home builder and remodeler since 1984";
+export const shareDescription =
+  "JC Enterprises builds custom homes and handles remodels and ongoing maintenance in Bellevue and the greater Seattle area.";
+export const ogImage = shareUrl + "/og/jcecs-estate-front-1200x630.jpg";
 export const ogImageAlt =
-  "Curved stone stair and formal entry of a finished brick-and-siding custom home, built by JC Enterprises.";
+  "Street view of a finished brick-and-siding custom home with a stone walk, lamp posts and a curved stair, built by JC Enterprises.";
+
+export function shareMeta(path: string) {
+  const url = shareUrl + (path === "/" ? "/" : path);
+  return [
+    { property: "og:title", content: shareTitle },
+    { property: "og:description", content: shareDescription },
+    { property: "og:url", content: url },
+    { property: "og:type", content: "website" },
+    { property: "og:image", content: ogImage },
+    { property: "og:image:width", content: "1200" },
+    { property: "og:image:height", content: "630" },
+    { property: "og:image:alt", content: ogImageAlt },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: shareTitle },
+    { name: "twitter:description", content: shareDescription },
+    { name: "twitter:image", content: ogImage },
+  ];
+}
 
 export function pageMeta(title: string, path: string, description = siteDescription) {
-  const url = `${siteUrl}${path === "/" ? "/" : path}`;
-  return [
-    { title },
-    { property: "og:title", content: title },
-    { property: "og:description", content: description },
-    { property: "og:url", content: url },
-    { name: "twitter:title", content: title },
-    { name: "twitter:description", content: description },
-  ];
+  return [{ title }, ...shareMeta(path)];
 }
 
 const kitchens = "gallery/homepage/Kitchens";
