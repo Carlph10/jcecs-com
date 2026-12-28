@@ -58,6 +58,7 @@ p { margin: 0 0 14px; }
   z-index: 40;
   background: transparent;
   color: var(--color-cream);
+  transition: background-color 700ms ease, backdrop-filter 700ms ease;
 }
 
 #header.is-solid,
@@ -123,6 +124,7 @@ p { margin: 0 0 14px; }
 #top-menu a {
   color: var(--color-cream);
   font-size: 16px;
+  transition: color 450ms ease;
 }
 
 #top-menu a:hover,
@@ -205,6 +207,7 @@ p { margin: 0 0 14px; }
   text-transform: uppercase;
   border: 1px solid var(--color-brass);
   cursor: pointer;
+  transition: background-color 450ms ease, color 450ms ease, border-color 450ms ease;
 }
 
 .btn:hover {
@@ -725,17 +728,23 @@ p { margin: 0 0 14px; }
 
 blockquote {
   margin: 0;
-  padding: 24px;
-  background: var(--color-paper);
-  border-top: 2px solid var(--color-brass);
+  padding: 4px 6px 0;
+  background: transparent;
+  border: 0;
 }
 
-blockquote p { margin: 0; }
+blockquote p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.45;
+}
 
 blockquote footer {
-  margin-top: 16px;
-  font-size: 14px;
-  letter-spacing: 0.04em;
+  margin-top: 18px;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 .consult { background: var(--color-paper); }

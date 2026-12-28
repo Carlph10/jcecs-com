@@ -19,8 +19,7 @@ function Why() {
         </p>
         <p>
           Many of our clients have been with us for years completing their home’s design and ongoing
-          maintenance. On the testimony page you will get a sense of how our clients feel about JC
-          Enterprises and its services. We feel honored to be a part of their story.
+          maintenance. We feel honored to be a part of their story.
         </p>
         <div className="quotes">
           <blockquote>
