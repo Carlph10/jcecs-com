@@ -247,7 +247,6 @@ export const poolPhotos = [
 ];
 
 export const deckPhotos = [
-  `${decks}/timber-deck-and-pergola-fireplace.webp`,
   `${decks}/timber-deck-built-in-grill.webp`,
   `${decks}/timber-deck-under-pergola-seating.webp`,
   `${decks}/timber-deck-steps-and-pergola.webp`,
