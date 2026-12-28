@@ -169,4 +169,25 @@ export const beforeAfterPairs: BeforeAfterPair[] = [
     "Great room with tall arched windows, a wood mantel and a dining arch, before the remodel",
     "Same great room after the remodel, with dark window trim, a new mantel and a ring chandelier",
   ),
+  // Stair hall and dining room. 2014 listing photos are the before, 2021 the after.
+  // The 2021 stair photo is a wide shot, so the slider uses the staircase portion and the tall frame.
+  // The small NWMLS mark stays in the corner of the dining-room after.
+  pair(
+    "stair-hall",
+    "indoor",
+    "Stair hall",
+    680,
+    1024,
+    "Stair hall with a curved stone stair, an iron scroll rail, yellow walls and a tile floor, before the remodel",
+    "Same stair hall after the remodel, with dark treads, white walls, an iron rail and a black and white checkerboard floor",
+  ),
+  pair(
+    "dining-room-fireplace",
+    "indoor",
+    "Dining room with fireplace",
+    1024,
+    680,
+    "Dining room with a wood table, rust-colored walls, a stone fireplace and French doors, before the remodel",
+    "Dining room after the remodel, with a long wood table, dark ceiling beams, a stone mantel and dark wood floors",
+  ),
 ];

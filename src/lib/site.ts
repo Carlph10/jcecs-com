@@ -180,18 +180,6 @@ export const indoorPhotos = [
   `${indoor}/stone-fireplace-living-room-angle.webp`,
   `${indoor}/modern-open-interior-with-columns.webp`,
   `${indoor}/modern-living-room-with-media-wall.webp`,
-  `${indoor}/meckley-stone-entry-and-door.webp`,
-  `${indoor}/meckley-stair-hall.webp`,
-  `${indoor}/meckley-wood-dining-room.webp`,
-  `${indoor}/meckley-living-room-stone-fireplace.webp`,
-  `${indoor}/meckley-sunroom-seating.webp`,
-  `${indoor}/meckley-breakfast-nook.webp`,
-  `${indoor}/meckley-dining-room-with-fireplace.webp`,
-  `${indoor}/meckley-bedroom.webp`,
-  `${indoor}/meckley-upper-landing.webp`,
-  `${indoor}/meckley-canopy-bedroom.webp`,
-  `${indoor}/meckley-bedroom-sitting.webp`,
-  `${indoor}/meckley-billiards-room.webp`,
   `${indoor}/living-room-with-tall-grid-windows.webp`,
   `${indoor}/living-room-with-loft-and-stair.webp`,
 ];
@@ -351,7 +339,12 @@ export function photoLabel(file: string) {
   const base = file.split("/").pop() ?? file;
   const stem = base.replace(/\.[^.]+$/, "");
   if (!/^\d/.test(stem) && stem.includes("-") && !stem.startsWith("Home-page")) {
-    const words = stem.replace(/-/g, " ");
+    const words = stem
+      .replace(/-/g, " ")
+      .replace(/\b(?:wolff|fanning|meckley|stoecker|alton)\b/gi, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (!words) return "Project";
     return words.charAt(0).toUpperCase() + words.slice(1);
   }
   if (file.includes("/Kitchens/")) return "Kitchen";

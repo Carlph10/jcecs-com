@@ -2008,5 +2008,41 @@
       "file": "gallery/before-after/kennedy-great-room-after.webp",
       "w": 1024
     }
+  ],
+  "gallery/before-after/stair-hall-before.webp": [
+    {
+      "file": "gallery/before-after/stair-hall-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/stair-hall-before.webp",
+      "w": 680
+    }
+  ],
+  "gallery/before-after/stair-hall-after.webp": [
+    {
+      "file": "gallery/before-after/stair-hall-after.webp",
+      "w": 452
+    }
+  ],
+  "gallery/before-after/dining-room-fireplace-before.webp": [
+    {
+      "file": "gallery/before-after/dining-room-fireplace-before-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/dining-room-fireplace-before.webp",
+      "w": 1024
+    }
+  ],
+  "gallery/before-after/dining-room-fireplace-after.webp": [
+    {
+      "file": "gallery/before-after/dining-room-fireplace-after-640.webp",
+      "w": 640
+    },
+    {
+      "file": "gallery/before-after/dining-room-fireplace-after.webp",
+      "w": 1024
+    }
   ]
 }
