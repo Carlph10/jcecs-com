@@ -106,7 +106,7 @@ export function SiteFrame({ children, home }: { children: ReactNode; home?: bool
       <header id="header" className={solid || open ? "is-solid" : ""}>
         <div className="header-inner">
           <Link to="/" className="brand" onClick={() => setOpen(false)}>
-            <img src={WORDMARK} alt="JC Enterprises" width={1800} height={172} />
+            <img src={WORDMARK} alt="JC Enterprises" width={4014} height={340} />
           </Link>
           <nav id="top-menu" ref={menuRef} className={open ? "open" : ""}>
             <ul>
@@ -173,7 +173,7 @@ export function SiteFrame({ children, home }: { children: ReactNode; home?: bool
       <footer id="footer-row">
         <div id="footer">
           <div>
-            <img src={WORDMARK} alt="" width={1800} height={172} />
+            <img src={WORDMARK} alt="" width={4014} height={340} />
             <p className="motto">Seattle’s premier home builder and remodeler since 1984</p>
           </div>
           <div>
