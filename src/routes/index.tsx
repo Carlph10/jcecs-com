@@ -3,6 +3,7 @@ import { SiteFrame } from "@/components/site-frame";
 import { HeroStills } from "@/components/hero-stills";
 import { PortfolioFilter } from "@/components/portfolio-filter";
 import { InquiryForm } from "@/components/inquiry-form";
+import { WhyUsQuotes } from "@/components/why-us-quotes";
 import { heroStills, LICENSE, media, pageBanners, pageMeta, photoLabel, servicePhotos } from "@/lib/site";
 
 const heroLead = heroStills[0];
@@ -193,36 +194,27 @@ function Home() {
           <p className="eyebrow">Clients</p>
           <h2>In their words</h2>
         </div>
-        <div className="quotes">
-          <blockquote>
-            <p>
-              JC Enterprises has done a number of projects for us over the last seven years and they
-              have always exceeded our expectations. They’re master craftsmen, incredibly responsive
-              and extraordinarily professional.
-            </p>
-            <footer>Mark Fanning, client</footer>
-          </blockquote>
-          <blockquote>
-            <p>
-              Over the nearly 18 years that we have dealt with JC Enterprises, your company has
-              constantly provided the highest quality of workmanship and integrity. We’ve always
-              known that we could count on you after the job was done.
-            </p>
-            <footer>Ronald Kaufman, client</footer>
-          </blockquote>
-          <blockquote>
-            <p>
-              I have enjoyed working with JC Enterprises for almost 10 years now. JC is definitely in
-              our top tier of clients. I have given Carl’s name out to clients recently considering a
-              remodel.
-            </p>
-            <footer>Paul Valley, Organized Spaces</footer>
-          </blockquote>
-        </div>
+        <WhyUsQuotes
+          quotes={[
+            {
+              text: "JC Enterprises has done a number of projects for us over the last seven years and they have always exceeded our expectations. They’re master craftsmen, incredibly responsive and extraordinarily professional.",
+              by: "Mark Fanning, client",
+            },
+            {
+              text: "Over the nearly 18 years that we have dealt with JC Enterprises, your company has constantly provided the highest quality of workmanship and integrity. We’ve always known that we could count on you after the job was done.",
+              by: "Ronald Kaufman, client",
+            },
+            {
+              text: "I have enjoyed working with JC Enterprises for almost 10 years now. JC is definitely in our top tier of clients. I have given Carl’s name out to clients recently considering a remodel.",
+              by: "Paul Valley, Organized Spaces",
+            },
+          ]}
+        />
+
       </section>
 
       <section className="consult">
-        <div className="section consult-grid">
+        <div className="section consult-grid consult-stacked">
           <div>
             <p className="eyebrow">Bellevue</p>
             <h2>Tell us about the house.</h2>

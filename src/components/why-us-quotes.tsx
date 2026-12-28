@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 
-const quotes = [
+export type ClientQuote = { text: string; by: string };
+
+const whyUsQuotes: ClientQuote[] = [
   {
     text: "JC Enterprises has done a number of projects for us over the last seven years and they have always exceeded our expectations. They're master craftsmen, incredibly responsive and extraordinarily professional. They collaborated with us every step of the way and were remarkable in bringing the vision we had for our home to life. Perhaps best of all we have had very positive experiences with every JC team member who has ever worked on our home (and there have been dozens over the years). They are a first class organization. \"",
     by: "Mark Fanning, Client",
@@ -17,8 +19,8 @@ const quotes = [
 
 const HOLD_MS = 8000;
 
-/** Why Us: one large quote at a time that rotates, and pauses while hovered or focused. */
-export function WhyUsQuotes() {
+/** One large quote at a time that rotates, and pauses while hovered or focused. */
+export function WhyUsQuotes({ quotes = whyUsQuotes }: { quotes?: ClientQuote[] }) {
   const [index, setIndex] = useState(0);
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);

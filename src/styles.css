@@ -1193,3 +1193,20 @@ blockquote footer {
   .why-quote,
   .why-quote.is-active { transition: none; transform: none; }
 }
+
+/* Homepage consult: intro centered on top, form underneath */
+.consult-stacked {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 32px;
+}
+
+.consult-stacked > div {
+  text-align: center;
+  max-width: 640px;
+}
+
+.consult-stacked > form.contact {
+  width: 100%;
+  text-align: left;
+}
