@@ -52,12 +52,6 @@ export const heroPhotoLarge = "gallery/homepage/hero-estate-front-3200.webp";
 /** Homepage hero, in order. About 6 seconds each. Not added to the gallery. */
 export const heroStills = [
   {
-    src: "gallery/homepage/hero/wolff-twilight-front.webp",
-    width: 1154,
-    height: 641,
-    alt: "Twilight front elevation of a modern custom home among evergreens, with warm interior lighting, stone and wood cladding, and a paved motor court, built by JC Enterprises",
-  },
-  {
     src: "gallery/homepage/hero/estate-front-3840.webp",
     small: "gallery/homepage/hero/estate-front-1280.webp",
     width: 3840,
@@ -70,6 +64,12 @@ export const heroStills = [
     width: 3840,
     height: 2528,
     alt: "White kitchen with a granite island, stainless double ovens, and a dining room beyond, built by JC Enterprises",
+  },
+  {
+    src: "gallery/homepage/hero/wolff-twilight-front.webp",
+    width: 1154,
+    height: 641,
+    alt: "Twilight front elevation of a modern custom home among evergreens, with warm interior lighting, stone and wood cladding, and a paved motor court, built by JC Enterprises",
   },
 ] as const;
 
