@@ -190,7 +190,7 @@ function Home() {
       </section>
 
       <section className="section">
-        <div className="section-head">
+        <div className="section-head section-head-centered">
           <p className="eyebrow">Clients</p>
           <h2>In their words</h2>
         </div>
