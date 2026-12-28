@@ -4,9 +4,14 @@ import { HeroStills } from "@/components/hero-stills";
 import { PortfolioFilter } from "@/components/portfolio-filter";
 import { InquiryForm } from "@/components/inquiry-form";
 import { WhyUsQuotes } from "@/components/why-us-quotes";
+import { BeforeAfterSlider } from "@/components/before-after-slider";
+import { ParallaxPhoto } from "@/components/parallax-photo";
+import { beforeAfterPairs } from "@/data/before-after";
 import { heroStills, LICENSE, media, pageBanners, pageMeta, photoLabel, servicePhotos } from "@/lib/site";
 
 const heroLead = heroStills[0];
+const builderPair = beforeAfterPairs.find((pair) => pair.id === "stoecker-kitchen")!;
+const processPhoto = media("gallery/homepage/IndoorSpaces/wolff-great-room-toward-windows.webp");
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -78,15 +83,14 @@ function Home() {
             About the company
           </Link>
         </div>
-        <img
-          src={media(servicePhotos.remodel)}
-          alt={photoLabel(servicePhotos.remodel)}
-          width={3}
-          height={2}
-          loading="lazy"
-          decoding="async"
-          sizes="(max-width: 900px) 100vw, 50vw"
-        />
+        <div className="intro-compare">
+          <BeforeAfterSlider
+            before={builderPair.before}
+            after={builderPair.after}
+            title={builderPair.title}
+          />
+          <p className="intro-compare-hint">Drag the slider to compare before and after.</p>
+        </div>
       </section>
 
       <section className="section">
@@ -158,7 +162,8 @@ function Home() {
         <PortfolioFilter limit={9} />
       </section>
 
-      <section className="band">
+      <section className="band band-photo">
+        <ParallaxPhoto src={processPhoto} />
         <div className="section">
           <div className="section-head">
             <p className="eyebrow">How it goes</p>
@@ -226,11 +231,7 @@ function Home() {
               License #{LICENSE}
             </p>
           </div>
-          <InquiryForm
-            source="homepage"
-            messageLabel="What are you considering?"
-            messageRequired
-          />
+          <InquiryForm source="homepage" detailed />
         </div>
       </section>
     </SiteFrame>

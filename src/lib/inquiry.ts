@@ -24,6 +24,9 @@ export const sendInquiry = createServerFn({ method: "POST" })
     if (!name || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       throw new Error("Name and a valid email are required.");
     }
+    if (source === "homepage" && !phone) {
+      throw new Error("Phone is required.");
+    }
     return { name, email, phone, subject, message, source };
   })
   .handler(async ({ data }): Promise<InquiryResult> => {

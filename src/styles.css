@@ -1223,3 +1223,138 @@ blockquote footer {
 @media (max-width: 900px) {
   .section-head-centered { align-items: center; }
 }
+
+/* Homepage consult form: first/last name and service choices */
+.contact-names {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.contact-services {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.contact-services legend {
+  padding: 0;
+  margin: 0 0 10px;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.contact-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.contact label.contact-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  font-size: 16px;
+  letter-spacing: 0;
+  text-transform: none;
+  cursor: pointer;
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+
+.contact label.contact-option:hover { border-color: var(--color-brass); }
+
+.contact label.contact-option:has(input:checked) {
+  border-color: var(--color-brass-deep);
+  background: color-mix(in srgb, var(--color-brass) 12%, #fff);
+}
+
+.contact label.contact-option:has(input:focus-visible) {
+  outline: 2px solid var(--color-brass-deep);
+  outline-offset: 2px;
+}
+
+.contact-option input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  padding: 0;
+  flex: none;
+  accent-color: var(--color-brass-deep);
+}
+
+.contact-services .form-note { margin: 10px 0 0; }
+
+@media (max-width: 600px) {
+  .contact-names,
+  .contact-options { grid-template-columns: 1fr; }
+}
+
+/* Homepage process band: photo under a dark overlay, drifting on scroll */
+.band-photo {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--color-ink);
+  color: var(--color-cream);
+  border-block-color: transparent;
+}
+
+.band-parallax {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -22%;
+  height: 144%;
+  z-index: -2;
+  background-size: cover;
+  background-position: center 45%;
+  background-repeat: no-repeat;
+  will-change: transform;
+}
+
+.band-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to bottom,
+    rgba(14, 13, 12, 0.7) 0%,
+    rgba(14, 13, 12, 0.6) 50%,
+    rgba(14, 13, 12, 0.74) 100%
+  );
+}
+
+.band-photo .eyebrow { color: #f3e6cf; }
+.band-photo h2,
+.band-photo h3,
+.band-photo p {
+  color: var(--color-cream);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+.band-photo .process li { border-top-color: #d9bd86; }
+.band-photo .process span { color: #e4c98a; }
+
+@media (prefers-reduced-motion: reduce) {
+  .band-parallax { transform: none !important; }
+}
+
+/* Homepage builder section: before and after slider */
+.intro-compare { min-width: 0; }
+.intro-compare .before-after { margin: 0; }
+.intro .before-after img {
+  aspect-ratio: auto;
+  height: 100%;
+}
+.intro-compare-hint {
+  margin: 10px 0 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}

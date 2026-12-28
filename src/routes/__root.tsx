@@ -64,11 +64,12 @@ export const Route = createRootRoute({
       { name: "twitter:image", content: ogImage },
     ],
     links: [
-      { rel: "icon", href: "/images/wix/05a926_ebb111416e6841a5bf276ffa9a1b322c.png" },
+      { rel: "icon", type: "image/png", sizes: "32x32", href: "/jc-icon-32.png" },
+      { rel: "icon", type: "image/png", sizes: "512x512", href: "/jc-icon-512.png" },
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" },
       { rel: "manifest", href: "/__grok/manifest.webmanifest" },
-      { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
+      { rel: "apple-touch-icon", sizes: "180x180", href: "/jc-icon-180.png" },
     ],
     scripts: [
       {
