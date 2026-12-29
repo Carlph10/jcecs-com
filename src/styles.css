@@ -1568,3 +1568,60 @@ blockquote footer {
   }
 
 }
+
+/* Mobile heroes: balanced headings and no single-word ending */
+@media (max-width: 900px) {
+  .stage-copy h1,
+  .stage-copy p:not(.eyebrow),
+  .page-banner h1,
+  .page-banner p:not(.eyebrow) {
+    text-wrap: balance;
+  }
+
+  .stage-subhead-end {
+    white-space: nowrap;
+  }
+}
+
+/* Mobile menu: right-aligned items with services nested from the right */
+@media (max-width: 900px) {
+  #header #top-menu {
+    text-align: right;
+  }
+
+  #header #top-menu ul {
+    align-items: stretch;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #header #top-menu li {
+    width: 100%;
+    list-style: none;
+  }
+
+  #header #top-menu a,
+  #header #top-menu > ul > li > a {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    justify-content: flex-end;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+    text-indent: 0;
+  }
+
+  #header #top-menu li ul,
+  #header #top-menu.open li ul {
+    padding: 0;
+    align-items: stretch;
+  }
+
+  #header #top-menu li ul a {
+    padding: 0 20px 0 0;
+    font-size: 15px;
+  }
+}

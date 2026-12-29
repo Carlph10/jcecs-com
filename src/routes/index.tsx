@@ -35,7 +35,7 @@ function Home() {
         <div className="stage-copy">
           <p className="eyebrow">Bellevue · Eastside · Snoqualmie Valley</p>
           <h1>Seattle’s premier home builder and remodeler since 1984</h1>
-          <p>Custom homes, remodels, and the care that follows.</p>
+          <p>Custom homes, remodels, and the care <span className="stage-subhead-end">that follows.</span></p>
           <div className="stage-actions">
             <Link className="btn" to="/jc-gallery" search={{ filter: "all" }}>
               View the work
