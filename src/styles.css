@@ -1536,3 +1536,35 @@ blockquote footer {
     border-color: #d8cfc1;
   }
 }
+
+/* Mobile header: hamburger icon, with the phone link kept inside the menu */
+@media (max-width: 900px) {
+  #header .header-phone {
+    display: none;
+  }
+
+  #header .nav-toggle,
+  .is-home #header .nav-toggle,
+  #header .nav-toggle:hover,
+  .is-home #header .nav-toggle:hover {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    padding: 0;
+    margin-right: -8px;
+    background: transparent;
+    border: 0;
+    color: var(--color-cream);
+  }
+
+  #header .nav-toggle svg {
+    display: block;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.65));
+  }
+
+  #header .nav-toggle:focus-visible {
+    outline: 2px solid var(--color-cream);
+    outline-offset: 2px;
+  }
+
+}
